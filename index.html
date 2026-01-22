@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>École — Portail élèves</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <div class="brand">
+        <div class="brand__logo" aria-hidden="true"></div>
+        <div class="brand__text">
+          <div class="brand__name">École</div>
+          <div class="brand__tagline">Portail élèves — informations & ressources</div>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <a href="#accueil">Accueil</a>
+        <a href="#ressources">Ressources</a>
+        <a href="#actualites">Actualités</a>
+        <a href="#securite">Sécurité</a>
+        <a href="#contact" class="btn">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="accueil">
+    <section class="hero">
+      <div class="container hero__grid">
+        <div>
+          <h1>Bienvenue sur le portail élèves</h1>
+          <p class="lead">
+            Ici tu trouves les informations importantes, les ressources de cours,
+            et les règles de sécurité numérique.
+          </p>
+
+          <div class="hero__actions">
+            <a class="btn" href="#ressources">Voir les ressources</a>
+            <a class="btn btn--ghost" href="#securite">Se protéger en ligne</a>
+          </div>
+
+          <div class="note">
+            <strong>Rappel :</strong> l’école ne te demandera jamais ton mot de passe par e-mail ou SMS.
+          </div>
+        </div>
+
+        <div class="card hero__card" role="region" aria-label="Infos rapides">
+          <h2 class="card__title">Infos rapides</h2>
+          <ul class="list">
+            <li><strong>Horaires :</strong> 08:30 – 16:00</li>
+            <li><strong>Secrétariat :</strong> 08:00 – 12:30</li>
+            <li><strong>Règle :</strong> vérifier les liens avant de cliquer</li>
+          </ul>
+          <hr class="sep" />
+          <p class="muted">
+            En cas de message suspect, préviens un enseignant.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="ressources" class="section">
+      <div class="container">
+        <h2>Ressources</h2>
+        <p class="muted">Documents utiles pour l’année.</p>
+
+        <div class="grid">
+          <article class="card">
+            <h3 class="card__title">Informatique complémentaire</h3>
+            <p>Cours, schémas PC, réseaux, exercices.</p>
+            <a class="link" href="#contact">Demander le PDF</a>
+          </article>
+
+          <article class="card">
+            <h3 class="card__title">Méthode de travail</h3>
+            <p>Organisation, révisions, autonomie numérique.</p>
+            <a class="link" href="#contact">Voir les conseils</a>
+          </article>
+
+          <article class="card">
+            <h3 class="card__title">Règlement & vie scolaire</h3>
+            <p>Règles de base, absences, communication.</p>
+            <a class="link" href="#contact">Contacter le secrétariat</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="actualites" class="section section--alt">
+      <div class="container">
+        <h2>Actualités</h2>
+
+        <div class="timeline">
+          <div class="timeline__item">
+            <div class="badge">Semaine</div>
+            <div>
+              <h3>Rappel cybersécurité</h3>
+              <p class="muted">
+                Ne partage jamais ton mot de passe. Vérifie l’adresse de l’expéditeur et l’URL.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline__item">
+            <div class="badge">Info</div>
+            <div>
+              <h3>Travail demandé</h3>
+              <p class="muted">
+                Préparer une fiche “Identifier une arnaque en ligne” (exemples + réflexes).
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="securite" class="section">
+      <div class="container">
+        <h2>Sécurité : reconnaître les arnaques</h2>
+        <p class="muted">
+          Quelques réflexes simples pour éviter le phishing et protéger ses comptes.
+        </p>
+
+        <div class="grid grid--2">
+          <div class="card">
+            <h3 class="card__title">Signes d’un message de phishing</h3>
+            <ul class="list">
+              <li>Urgence : “dans 24h”, “dernier avertissement”</li>
+              <li>Menace : “compte bloqué”, “paiement refusé”</li>
+              <li>Lien bizarre ou raccourci</li>
+              <li>Demande d’informations personnelles</li>
+              <li>Fautes ou ton inhabituel</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3 class="card__title">Réflexes à adopter</h3>
+            <ol class="list">
+              <li>Ne clique pas tout de suite</li>
+              <li>Vérifie l’adresse du site (URL)</li>
+              <li>Ouvre le site en tapant l’adresse toi-même</li>
+              <li>Ne donne jamais ton mot de passe par message</li>
+              <li>Demande conseil si tu doutes</li>
+            </ol>
+          </div>
+        </div>
+
+        <div class="callout">
+          <div>
+            <strong>Vérifier une fuite de données :</strong>
+            tu peux vérifier une adresse e-mail sur Have I Been Pwned (sans donner ton mot de passe).
+          </div>
+          <a class="btn btn--small" href="https://haveibeenpwned.com" target="_blank" rel="noreferrer">
+            Ouvrir le site
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section--alt">
+      <div class="container">
+        <h2>Contact</h2>
+        <p class="muted">
+          Ce portail est un modèle pédagogique. Pour une vraie école, on ajouterait les infos officielles.
+        </p>
+
+        <div class="grid grid--2">
+          <div class="card">
+            <h3 class="card__title">Secrétariat</h3>
+            <p class="muted">Téléphone : 000 00 00 00<br />E-mail : secretariat@ecole.exemple</p>
+          </div>
+
+          <div class="card">
+            <h3 class="card__title">Support numérique</h3>
+            <p class="muted">
+              Si tu reçois un message suspect, ne réponds pas et préviens un enseignant.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>© École — Portail élèves (modèle pédagogique)</span>
+      <span class="muted">Version HTML/CSS</span>
+    </div>
+  </footer>
+</body>
+</html>
